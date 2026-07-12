@@ -5,11 +5,11 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LinearRegression, Ridge
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_squared_error, r2_score
+from sklearn.pipeline import Pipeline
 
 # --- Load dataset ---
 df = pd.read_csv("cleaned_data.csv")
 print("Dataset loaded with shape:", df.shape)
-
 # --- Encode target variable (leave) ---
 leave_map = {
     "Very easy": 0,
@@ -18,16 +18,6 @@ leave_map = {
     "Very difficult": 3,
     "Don't know": -1
 }
-df["leave"] = df["leave"].map(leave_map)
-print("Leave column encoded. Unique values:", df["leave"].unique())
-
-# --- Define regression target ---
-y_reg = df["leave"]
-
-# --- Define features (drop targets) ---
-X = df.drop(columns=["leave", "treatment"])
-print("Feature matrix shape:", X.shape)
-
 # --- Ordinal encoding for ordered categories ---
 ordinal_maps = {
     "work_interfere": {"Never":0, "Rarely":1, "Sometimes":2, "Often":3, "Unknown":-1},
@@ -39,6 +29,17 @@ for col, mapping in ordinal_maps.items():
         df[col] = df[col].map(mapping)
         print(f"Encoded {col} with ordinal mapping.")
 
+df["leave"] = df["leave"].map(leave_map)
+print("Leave column encoded. Unique values:", df["leave"].unique())
+
+# --- Define regression target ---
+y_reg = df["leave"]
+
+# --- Define features (drop targets) ---
+X = df.drop(columns=["leave", "treatment"])
+print("Feature matrix shape:", X.shape)
+
+
 # --- One-hot encode nominal features ---
 X = pd.get_dummies(X, drop_first=True)
 print("After one-hot encoding, feature matrix shape:", X.shape)
@@ -49,11 +50,18 @@ X_train, X_test, y_train, y_test = train_test_split(
 )
 print("Train set size:", X_train.shape[0], "Test set size:", X_test.shape[0])
 
+
 # --- Scaling ---
 scaler = StandardScaler()
 X_train_scaled = scaler.fit_transform(X_train)
 X_test_scaled = scaler.transform(X_test)
 print("Scaling applied to features.")
+
+from sklearn.impute import SimpleImputer
+
+imputer = SimpleImputer(strategy="median")
+X_train_scaled = imputer.fit_transform(X_train_scaled)
+X_test_scaled = imputer.transform(X_test_scaled)
 
 # --- Linear Regression ---
 lin_reg = LinearRegression().fit(X_train_scaled, y_train)

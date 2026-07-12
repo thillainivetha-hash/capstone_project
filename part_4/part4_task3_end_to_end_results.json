@@ -8,24 +8,24 @@
       "benefits": "Yes"
     },
     "predicted_class": 0,
-    "predicted_prob": 0.573903931233011,
-    "llm_temp0_raw": "{\n  \"prediction_label\": \"0\",\n  \"confidence_level\": \"medium\",\n  \"top_reason\": \"family_history\",\n  \"second_reason\": \"work_interfere\",\n  \"next_step\": \"Further investigate the impact of family history and work interference on the prediction.\"\n}",
+    "predicted_prob": 0.68,
+    "llm_temp0_raw": "{\n  \"prediction_label\": \"0\",\n  \"confidence_level\": \"medium\",\n  \"top_reason\": \"Age is 30\",\n  \"second_reason\": \"Work interference is often\",\n  \"next_step\": \"Further analysis may be needed to increase confidence\"\n}",
     "llm_temp0_parsed": {
       "prediction_label": "0",
       "confidence_level": "medium",
-      "top_reason": "family_history",
-      "second_reason": "work_interfere",
-      "next_step": "Further investigate the impact of family history and work interference on the prediction."
+      "top_reason": "Age is 30",
+      "second_reason": "Work interference is often",
+      "next_step": "Further analysis may be needed to increase confidence"
     },
     "llm_temp0_valid": true,
     "llm_temp0_error": null,
-    "llm_temp07_raw": "{\n  \"prediction_label\": \"0\",\n  \"confidence_level\": \"medium\",\n  \"top_reason\": \"family_history\",\n  \"second_reason\": \"work_interfere\",\n  \"next_step\": \"Further investigation may be needed to determine the impact of work interference on the predicted outcome.\"\n}",
+    "llm_temp07_raw": "{\n  \"prediction_label\": \"0\",\n  \"confidence_level\": \"medium\",\n  \"top_reason\": \"Age\",\n  \"second_reason\": \"work_interfere\",\n  \"next_step\": \"Further analyze the impact of family history and benefits on the prediction\"\n}",
     "llm_temp07_parsed": {
       "prediction_label": "0",
       "confidence_level": "medium",
-      "top_reason": "family_history",
+      "top_reason": "Age",
       "second_reason": "work_interfere",
-      "next_step": "Further investigation may be needed to determine the impact of work interference on the predicted outcome."
+      "next_step": "Further analyze the impact of family history and benefits on the prediction"
     },
     "llm_temp07_valid": true,
     "llm_temp07_error": null,
@@ -41,7 +41,7 @@
       "benefits": "No"
     },
     "predicted_class": 0,
-    "predicted_prob": 0.573903931233011,
+    "predicted_prob": 0.64,
     "llm_temp0_raw": "{\n  \"prediction_label\": \"0\",\n  \"confidence_level\": \"medium\",\n  \"top_reason\": \"Age\",\n  \"second_reason\": \"Gender\",\n  \"next_step\": \"Further analysis may be needed to improve prediction accuracy.\"\n}",
     "llm_temp0_parsed": {
       "prediction_label": "0",
@@ -52,13 +52,13 @@
     },
     "llm_temp0_valid": true,
     "llm_temp0_error": null,
-    "llm_temp07_raw": "{\n  \"prediction_label\": \"0\",\n  \"confidence_level\": \"medium\",\n  \"top_reason\": \"Age\",\n  \"second_reason\": \"work_interfere\",\n  \"next_step\": \"Further analysis may be needed to improve prediction accuracy.\"\n}",
+    "llm_temp07_raw": "{\n  \"prediction_label\": \"0\",\n  \"confidence_level\": \"medium\",\n  \"top_reason\": \"Age and Gender\",\n  \"second_reason\": \"Family history and Work interfere\",\n  \"next_step\": \"Further analysis may be needed due to moderate confidence level\"\n}",
     "llm_temp07_parsed": {
       "prediction_label": "0",
       "confidence_level": "medium",
-      "top_reason": "Age",
-      "second_reason": "work_interfere",
-      "next_step": "Further analysis may be needed to improve prediction accuracy."
+      "top_reason": "Age and Gender",
+      "second_reason": "Family history and Work interfere",
+      "next_step": "Further analysis may be needed due to moderate confidence level"
     },
     "llm_temp07_valid": true,
     "llm_temp07_error": null,
@@ -74,7 +74,7 @@
       "benefits": "Not sure"
     },
     "predicted_class": 0,
-    "predicted_prob": 0.573903931233011,
+    "predicted_prob": 0.675,
     "llm_temp0_raw": "{\n  \"prediction_label\": \"0\",\n  \"confidence_level\": \"medium\",\n  \"top_reason\": \"Age is relatively young\",\n  \"second_reason\": \"Family history of mental health issues\",\n  \"next_step\": \"Further investigate work interference\"\n}",
     "llm_temp0_parsed": {
       "prediction_label": "0",
@@ -85,13 +85,13 @@
     },
     "llm_temp0_valid": true,
     "llm_temp0_error": null,
-    "llm_temp07_raw": "{\n  \"prediction_label\": \"0\",\n  \"confidence_level\": \"medium\",\n  \"top_reason\": \"Age\",\n  \"second_reason\": \"family_history\",\n  \"next_step\": \"Further evaluation may be needed to improve prediction accuracy.\"\n}",
+    "llm_temp07_raw": "{\n  \"prediction_label\": \"0\",\n  \"confidence_level\": \"medium\",\n  \"top_reason\": \"Age\",\n  \"second_reason\": \"family_history\",\n  \"next_step\": \"Further evaluate the impact of work interference and benefits on the prediction\"\n}",
     "llm_temp07_parsed": {
       "prediction_label": "0",
       "confidence_level": "medium",
       "top_reason": "Age",
       "second_reason": "family_history",
-      "next_step": "Further evaluation may be needed to improve prediction accuracy."
+      "next_step": "Further evaluate the impact of work interference and benefits on the prediction"
     },
     "llm_temp07_valid": true,
     "llm_temp07_error": null,
