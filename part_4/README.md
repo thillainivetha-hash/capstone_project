@@ -25,6 +25,7 @@ This part demonstrates how to layer an LLM-powered feature on top of the data wo
 ### Input
 ```json
 {"Age": 30, "Gender": "Male", "family_history": "Yes", "work_interfere": "Often", "benefits": "Yes"}
+```
 
 
 ### Temperature Choice
